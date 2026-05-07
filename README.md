@@ -51,3 +51,5 @@ mini_games/
 ```bash
 python main.py
 ````
+# nucleus-of-mini-games
+nostalgia mini game
